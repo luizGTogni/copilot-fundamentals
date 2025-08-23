@@ -28,3 +28,19 @@ O Dataverse é a camada de armazenamento de dados do Microsoft Power Platform. G
 ## Pipelines
 
 Os Pipelines são fluxos que conectam diferentes etapas da criação e execução de agentes: Permite que um agente execute múltiplas tarefas em sequência ou condicionalmente (ex.: consultar um banco de dados, processar a resposta e enviar um e-mail).
+
+# Fundamentos do Azure AI
+
+### Speech Studio
+- Criação de recurso no Azure Speech Studio
+- Transcrição de áudio em texto
+- Conversão de texto em fala
+
+### Language Studio
+- Análise de sentimentos
+- Reconhecimento de entidades
+- Resumo de texto
+
+## Aprendizados
+- **Speech Studio** é intuitivo, mas a configuração do idioma e da voz impacta diretamente na acurácia.  
+- **Language Studio** é uma ferramenta para análise de texto, útil para chatbots e análise de feedback.  
